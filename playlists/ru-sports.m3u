@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/anarabbasov2010-eng/AZ-RU-IPTV-Hub/main/epg/programs.xml"
-# Russian Sports | generated 2026-12-26T00:11:32+00:00
+# Russian Sports | generated 2026-12-26T06:05:54+00:00
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru" tvg-name="Astrahan.Ru Sport" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="RU • Sports",Astrahan.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1 Russia" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="RU • Sports",Eurosport 1 Russia
+#EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="RU • Sports",Eurosport 2 Russia
 https://s1.iptv-24.net/blocked/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl@Rossiya" tvg-name="FightBox Rossiya" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="RU • Sports",FightBox Rossiya
 http://194.213.121.1:4321/udp/228.0.0.229:1234
