@@ -1,16 +1,5 @@
 [
   {
-    "generated_at": "2026-10-25T04:53:58+00:00",
-    "online_unique_channels": 406,
-    "online_candidates": 731,
-    "offline_candidates": 367,
-    "deep_checked": 536,
-    "deep_segment_ok": 359,
-    "epg_mapped_channels": 0,
-    "epg_channels": 0,
-    "epg_programs": 0
-  },
-  {
     "generated_at": "2026-10-25T13:18:18+00:00",
     "online_unique_channels": 408,
     "online_candidates": 729,
@@ -1843,6 +1832,17 @@
     "offline_candidates": 335,
     "deep_checked": 504,
     "deep_segment_ok": 354,
+    "epg_mapped_channels": 0,
+    "epg_channels": 0,
+    "epg_programs": 0
+  },
+  {
+    "generated_at": "2026-12-30T06:43:52+00:00",
+    "online_unique_channels": 322,
+    "online_candidates": 514,
+    "offline_candidates": 339,
+    "deep_checked": 498,
+    "deep_segment_ok": 347,
     "epg_mapped_channels": 0,
     "epg_channels": 0,
     "epg_programs": 0
